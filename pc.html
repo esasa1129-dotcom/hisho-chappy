@@ -1,4 +1,4 @@
-<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>秘書チャッピー PC版 v3.9.134</title><style>:root{font-family:system-ui,-apple-system,sans-serif;color:#24364b;background:#f4f7fb}*{box-sizing:border-box}body{margin:0}header{background:white;padding:14px 16px;display:flex;justify-content:space-between;align-items:center;box-shadow:0 1px 5px #dbe3ef}h1{font-size:20px;margin:0}small{color:#64748b}main{max-width:760px;margin:auto;padding:14px 12px 90px}.card{background:white;border:1px solid #e1e8f0;border-radius:15px;padding:15px;margin-bottom:13px;box-shadow:0 2px 7px #e9eef6}h2{font-size:16px;margin:0 0 12px}.task{display:flex;align-items:center;gap:9px;padding:10px 0;border-bottom:1px solid #edf1f6}.task:last-child{border:0}.task.done span{text-decoration:line-through;color:#94a3b8}.task span{flex:1}.pill{font-size:11px;background:#e8f1fb;border-radius:15px;padding:4px 7px;color:#245e98}.btn,button{font:inherit;cursor:pointer}button{border:0;background:#e8f1fb;color:#205c95;padding:9px 12px;border-radius:10px}.primary{background:#286ba9;color:white}.row .ruleDay{width:auto}.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.muted{font-size:13px;color:#64748b}.week{display:grid;grid-template-columns:repeat(7,1fr);gap:5px}.day{border-radius:9px;background:#f2f6fb;padding:9px 2px;text-align:center;font-size:12px;min-width:0}.day.sat,.month button.sat{background:#d5e5f8;color:#28639e}.day.sun,.month button.sun{background:#fce8e8;color:#b94d59}.holidayname{display:block;font-size:9px;line-height:1.15;color:#b94d59;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:2px}.offlabel{display:block;font-size:clamp(8px,2.5vw,10px);color:#b94d59;font-weight:700;margin-top:3px;white-space:nowrap;line-height:1.15}.offlabel.leave-label{color:#28639e}.month button{min-width:0;overflow:hidden}.month button .offlabel{letter-spacing:-.3px}.day.selected .offlabel,.month button.selected .offlabel,.day.selected .holidayname,.month button.selected .holidayname{color:inherit}.day.selected{background:#286ba9;color:white}.day.today{outline:2px solid #93bce2}.month{display:grid;grid-template-columns:repeat(7,1fr);gap:4px}.month button{padding:9px 0;background:#f2f6fb}.month button.selected{background:#286ba9;color:white}.month .heading{text-align:center;font-size:12px;color:#64748b;padding:5px 0}.float{position:fixed;right:16px;bottom:17px;display:flex;gap:7px;align-items:center;z-index:90}.float button{border-radius:50%;width:52px;height:52px;font-size:23px;box-shadow:0 3px 12px #b8c6d6}.float .primary{background:#286ba9}.float .quick-add{width:52px;height:52px;font-size:23px;background:#e8f1fb;color:#205c95}.float button{flex-shrink:0}@media(max-width:390px){.float{right:9px;gap:5px}.float button{width:47px;height:47px}.float .quick-add{width:47px;height:47px}}.modal{position:fixed;z-index:1000;inset:0;background:#162c4666;display:none;align-items:center;justify-content:center;padding:20px}.modal.open{display:flex}.dialog{width:min(100%,440px);max-height:calc(100dvh - 32px);overflow-y:auto;overscroll-behavior:contain;background:white;border-radius:16px;padding:20px}input,textarea,select{width:100%;padding:11px;border:1px solid #cbd5e1;border-radius:9px;font:inherit;margin:8px 0 12px}textarea{min-height:120px}#clock{width:var(--analog-clock-size,135px);height:var(--analog-clock-size,135px);cursor:default;display:block;margin:auto;flex-shrink:0}.clockwrap{text-align:center}nav{display:flex;gap:6px;overflow:auto;padding:9px 12px;background:#fff;border-top:1px solid #e2e8f0}nav button{white-space:nowrap;font-size:12px}nav button.active{background:#286ba9;color:white}.empty{padding:10px;color:#64748b;font-size:13px} .planline{border-left:3px solid #86aacf;padding:8px 10px;margin:7px 0;background:#f5f9fe;border-radius:5px;font-size:13px}.planline.fixed{border-left-color:#c38b46;background:#fff9f0}.planline.reserve{border-left-color:#4e9c85;background:#f0faf6}.planline.warn{border-left-color:#c55e60;background:#fff4f4}.planline small{display:block;margin-top:3px}.plan-summary{padding:10px;background:#eaf3fc;border-radius:9px;font-size:13px;margin-bottom:10px}.plan-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px} .timerbar{display:flex;align-items:center;gap:2px;flex-wrap:nowrap;margin-top:7px;min-width:0;justify-content:flex-start}.timerbar small{flex:0 1 auto!important;margin-right:4px!important;overflow:hidden;text-overflow:ellipsis}.timerbar small{margin-right:auto;min-width:0;font-size:11px;white-space:nowrap}.timerbar button{width:27px;height:30px;min-width:27px;min-height:30px;padding:0;font-size:16px;line-height:1;flex:0 0 27px;display:inline-flex;align-items:center;justify-content:center}.timerbar button{background:transparent;border:0;border-radius:4px;box-shadow:none}.timerbar button:disabled{opacity:.32;cursor:not-allowed}.noteedit textarea{width:100%;min-height:65px}.small-note{font-size:12px;margin-top:5px}.analysis{margin-top:8px;font-size:12px}.analysis summary{cursor:pointer}.planline button{margin:3px}.unfinished-list{margin:10px 0 12px}.unfinished-list h3{font-size:15px;margin:8px 0}.unfinished-list .task{padding:11px 6px}.unfinished-list .task.active-task{background:#e5f1ff;border:1px solid #8bbbe9;border-radius:10px;padding:11px 8px;margin:4px 0 7px}.unfinished-list .task.active-task b{color:#175c9d}.task-plan-info{font-size:12px;color:#476d92;margin-top:5px}.task-plan-info button{font-size:11px;padding:3px 7px;margin-left:4px}
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>秘書チャッピー PC版 v3.9.135</title><style>:root{font-family:system-ui,-apple-system,sans-serif;color:#24364b;background:#f4f7fb}*{box-sizing:border-box}body{margin:0}header{background:white;padding:14px 16px;display:flex;justify-content:space-between;align-items:center;box-shadow:0 1px 5px #dbe3ef}h1{font-size:20px;margin:0}small{color:#64748b}main{max-width:760px;margin:auto;padding:14px 12px 90px}.card{background:white;border:1px solid #e1e8f0;border-radius:15px;padding:15px;margin-bottom:13px;box-shadow:0 2px 7px #e9eef6}h2{font-size:16px;margin:0 0 12px}.task{display:flex;align-items:center;gap:9px;padding:10px 0;border-bottom:1px solid #edf1f6}.task:last-child{border:0}.task.done span{text-decoration:line-through;color:#94a3b8}.task span{flex:1}.pill{font-size:11px;background:#e8f1fb;border-radius:15px;padding:4px 7px;color:#245e98}.btn,button{font:inherit;cursor:pointer}button{border:0;background:#e8f1fb;color:#205c95;padding:9px 12px;border-radius:10px}.primary{background:#286ba9;color:white}.row .ruleDay{width:auto}.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.muted{font-size:13px;color:#64748b}.week{display:grid;grid-template-columns:repeat(7,1fr);gap:5px}.day{border-radius:9px;background:#f2f6fb;padding:9px 2px;text-align:center;font-size:12px;min-width:0}.day.sat,.month button.sat{background:#d5e5f8;color:#28639e}.day.sun,.month button.sun{background:#fce8e8;color:#b94d59}.holidayname{display:block;font-size:9px;line-height:1.15;color:#b94d59;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:2px}.offlabel{display:block;font-size:clamp(8px,2.5vw,10px);color:#b94d59;font-weight:700;margin-top:3px;white-space:nowrap;line-height:1.15}.offlabel.leave-label{color:#28639e}.month button{min-width:0;overflow:hidden}.month button .offlabel{letter-spacing:-.3px}.day.selected .offlabel,.month button.selected .offlabel,.day.selected .holidayname,.month button.selected .holidayname{color:inherit}.day.selected{background:#286ba9;color:white}.day.today{outline:2px solid #93bce2}.month{display:grid;grid-template-columns:repeat(7,1fr);gap:4px}.month button{padding:9px 0;background:#f2f6fb}.month button.selected{background:#286ba9;color:white}.month .heading{text-align:center;font-size:12px;color:#64748b;padding:5px 0}.float{position:fixed;right:16px;bottom:17px;display:flex;gap:7px;align-items:center;z-index:90}.float button{border-radius:50%;width:52px;height:52px;font-size:23px;box-shadow:0 3px 12px #b8c6d6}.float .primary{background:#286ba9}.float .quick-add{width:52px;height:52px;font-size:23px;background:#e8f1fb;color:#205c95}.float button{flex-shrink:0}@media(max-width:390px){.float{right:9px;gap:5px}.float button{width:47px;height:47px}.float .quick-add{width:47px;height:47px}}.modal{position:fixed;z-index:1000;inset:0;background:#162c4666;display:none;align-items:center;justify-content:center;padding:20px}.modal.open{display:flex}.dialog{width:min(100%,440px);max-height:calc(100dvh - 32px);overflow-y:auto;overscroll-behavior:contain;background:white;border-radius:16px;padding:20px}input,textarea,select{width:100%;padding:11px;border:1px solid #cbd5e1;border-radius:9px;font:inherit;margin:8px 0 12px}textarea{min-height:120px}#clock{width:var(--analog-clock-size,135px);height:var(--analog-clock-size,135px);cursor:default;display:block;margin:auto;flex-shrink:0}.clockwrap{text-align:center}nav{display:flex;gap:6px;overflow:auto;padding:9px 12px;background:#fff;border-top:1px solid #e2e8f0}nav button{white-space:nowrap;font-size:12px}nav button.active{background:#286ba9;color:white}.empty{padding:10px;color:#64748b;font-size:13px} .planline{border-left:3px solid #86aacf;padding:8px 10px;margin:7px 0;background:#f5f9fe;border-radius:5px;font-size:13px}.planline.fixed{border-left-color:#c38b46;background:#fff9f0}.planline.reserve{border-left-color:#4e9c85;background:#f0faf6}.planline.warn{border-left-color:#c55e60;background:#fff4f4}.planline small{display:block;margin-top:3px}.plan-summary{padding:10px;background:#eaf3fc;border-radius:9px;font-size:13px;margin-bottom:10px}.plan-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px} .timerbar{display:flex;align-items:center;gap:2px;flex-wrap:nowrap;margin-top:7px;min-width:0;justify-content:flex-start}.timerbar small{flex:0 1 auto!important;margin-right:4px!important;overflow:hidden;text-overflow:ellipsis}.timerbar small{margin-right:auto;min-width:0;font-size:11px;white-space:nowrap}.timerbar button{width:27px;height:30px;min-width:27px;min-height:30px;padding:0;font-size:16px;line-height:1;flex:0 0 27px;display:inline-flex;align-items:center;justify-content:center}.timerbar button{background:transparent;border:0;border-radius:4px;box-shadow:none}.timerbar button:disabled{opacity:.32;cursor:not-allowed}.noteedit textarea{width:100%;min-height:65px}.small-note{font-size:12px;margin-top:5px}.analysis{margin-top:8px;font-size:12px}.analysis summary{cursor:pointer}.planline button{margin:3px}.unfinished-list{margin:10px 0 12px}.unfinished-list h3{font-size:15px;margin:8px 0}.unfinished-list .task{padding:11px 6px}.unfinished-list .task.active-task{background:#e5f1ff;border:1px solid #8bbbe9;border-radius:10px;padding:11px 8px;margin:4px 0 7px}.unfinished-list .task.active-task b{color:#175c9d}.task-plan-info{font-size:12px;color:#476d92;margin-top:5px}.task-plan-info button{font-size:11px;padding:3px 7px;margin-left:4px}
 /* v3.8.6: 未完了一覧を縦方向にコンパクト化。操作ボタンのタップ領域は確保 */
 .unfinished-list{margin:6px 0 8px}
 .unfinished-list h3{margin:6px 0 5px;line-height:1.3}
@@ -1193,8 +1193,37 @@ function manualOcrLoadLibrary(){
  }).catch(error=>{manualOcrLoading=null;throw error});
  return manualOcrLoading;
 }
-async function manualOcrPrepareImage(file){
- // 高画素のスマホ写真でメモリ不足にならないよう最大3000pxに調整
+
+// 写真はメモリ内だけで保持し、切り抜き後に認識する。
+let manualOcrFile=null,manualOcrRect=null,manualOcrStart=null;
+function manualOcrPaint(){
+ const c=document.getElementById('manual-ocr-crop'),img=document.getElementById('manual-ocr-preview');if(!c||!img?.naturalWidth)return;
+ const scale=Math.min(1,900/Math.max(img.naturalWidth,img.naturalHeight));c.width=Math.round(img.naturalWidth*scale);c.height=Math.round(img.naturalHeight*scale);
+ const ctx=c.getContext('2d');ctx.drawImage(img,0,0,c.width,c.height);const r=manualOcrRect;
+ if(r){const x=r.x*c.width,y=r.y*c.height,w=r.w*c.width,h=r.h*c.height;ctx.fillStyle='rgba(0,0,0,.45)';ctx.fillRect(0,0,c.width,y);ctx.fillRect(0,y,x,h);ctx.fillRect(x+w,y,c.width-x-w,h);ctx.fillRect(0,y+h,c.width,c.height-y-h);ctx.strokeStyle='#1685ff';ctx.lineWidth=3;ctx.strokeRect(x,y,w,h);}
+}
+function manualOcrPoint(e){const r=e.currentTarget.getBoundingClientRect();return {x:Math.max(0,Math.min(1,(e.clientX-r.left)/r.width)),y:Math.max(0,Math.min(1,(e.clientY-r.top)/r.height))};}
+function manualOcrCropPointer(e,phase){
+ if(manualOcrBusy||!manualOcrFile)return;
+ if(phase==='down'){manualOcrStart=manualOcrPoint(e);e.currentTarget.setPointerCapture(e.pointerId);return;}
+ if(!manualOcrStart)return;
+ if(phase==='cancel'){manualOcrStart=null;manualOcrRect=null;manualOcrPaint();return;}
+ const p=manualOcrPoint(e),a=manualOcrStart;manualOcrRect={x:Math.min(a.x,p.x),y:Math.min(a.y,p.y),w:Math.abs(a.x-p.x),h:Math.abs(a.y-p.y)};
+ if(phase==='up'){manualOcrStart=null;if(manualOcrRect.w<.005||manualOcrRect.h<.005)manualOcrRect=null;}
+ manualOcrPaint();
+}
+function manualOcrClearCrop(){if(manualOcrBusy)return;manualOcrRect=null;manualOcrPaint();}
+function manualOcrBounds(w,h,r){if(!r)return [0,0,w,h];const x=Math.max(0,Math.min(w-1,Math.floor(r.x*w))),y=Math.max(0,Math.min(h-1,Math.floor(r.y*h)));return [x,y,Math.max(1,Math.min(w-x,Math.ceil((r.x+r.w)*w)-x)),Math.max(1,Math.min(h-y,Math.ceil((r.y+r.h)*h)-y))];}
+async function manualOcrWorker(lang,quality,options={}){
+ await manualOcrLoadLibrary();
+ // Full floating-point model; separate cache so older integer data is not reused.
+ if(quality==='best')return window.Tesseract.createWorker(lang,1,{...options,langPath:'https://raw.githubusercontent.com/tesseract-ocr/tessdata_best/main',gzip:false,cachePath:'hisho-ocr-best-v1'});
+ return window.Tesseract.createWorker(lang,1,options);
+}
+function manualOcrClean(text){return String(text||'').replace(/[\t ]+(?=[\u3000-\u30ff\u3400-\u9fff])/g,(space,offset,s)=>/[\u3000-\u30ff\u3400-\u9fff]/.test(s[offset-1]||'')?'':space).trim();}
+
+async function manualOcrPrepareImage(file,rect=null){
+ // 選択範囲を元画像から切り出してから最大3600px・900万画素に調整
  if(!file.type.startsWith('image/'))throw new Error('写真ファイルを選んでください');
  let bitmap=null, image=null, url=null;
  try{
@@ -1210,11 +1239,13 @@ async function manualOcrPrepareImage(file){
    w=image.naturalWidth;h=image.naturalHeight;
   }
   if(!w||!h)throw new Error('写真のサイズを取得できませんでした');
-  const ratio=Math.min(2,3000/Math.max(w,h));
-  const canvas=document.createElement('canvas');canvas.width=Math.max(1,Math.round(w*ratio));canvas.height=Math.max(1,Math.round(h*ratio));
+  const [sx,sy,sw0,sh0]=manualOcrBounds(w,h,rect);
+  const ratio=Math.min(4,3600/Math.max(sw0,sh0),Math.sqrt(9000000/(sw0*sh0)));
+  const pad=rect?20:0;
+  const canvas=document.createElement('canvas');canvas.width=Math.max(1,Math.round(sw0*ratio))+2*pad;canvas.height=Math.max(1,Math.round(sh0*ratio))+2*pad;
   const ctx=canvas.getContext('2d',{willReadFrequently:true});if(!ctx)throw new Error('画像を処理できませんでした');
   ctx.fillStyle='#fff';ctx.fillRect(0,0,canvas.width,canvas.height);
-  ctx.drawImage(bitmap||image,0,0,canvas.width,canvas.height);
+  ctx.imageSmoothingQuality='high';ctx.drawImage(bitmap||image,sx,sy,sw0,sh0,pad,pad,canvas.width-2*pad,canvas.height-2*pad);
   // JPEG再圧縮を避け、局所的な背景の明るさを推定して影を抑える。
   const toPng=c=>new Promise((resolve,reject)=>c.toBlob(b=>b?resolve(b):reject(new Error('画像を準備できませんでした')),'image/png'));
   const raw=await toPng(canvas);
@@ -1242,29 +1273,37 @@ async function manualOcrPrepareImage(file){
  }
 }
 async function manualOcrChoose(event){
- const file=event?.target?.files?.[0];
- if(event?.target)event.target.value='';
+ const file=event?.target?.files?.[0];if(event?.target)event.target.value='';
  if(!file||manualOcrBusy)return;
- if(file.size>30*1024*1024){manualOcrSetStatus('写真が大きすぎます。30MB未満の写真を選んでね。');return;}
+ if(file.size>30*1024*1024){manualOcrSetStatus('写真は30MB以下で試してね。');return;}
+ if(!file.type.startsWith('image/')){manualOcrSetStatus('写真ファイルを選んでね。');return;}
+ const old=document.getElementById('manual-ocr-text');if(old?.value.trim()&&!confirm('今の読み取り結果を消して新しい写真を選びますか？'))return;
+ const img=document.getElementById('manual-ocr-preview'),panel=document.getElementById('manual-ocr-crop-panel');if(!img||!panel)return;
+ if(manualOcrPreviewUrl)URL.revokeObjectURL(manualOcrPreviewUrl);
+ manualOcrFile=file;manualOcrRect=null;manualOcrStart=null;manualOcrCandidates=[];if(old)old.value='';document.getElementById('manual-ocr-output').style.display='none';
+ manualOcrPreviewUrl=URL.createObjectURL(file);img.style.display='none';
+ img.onload=()=>{panel.style.display='block';manualOcrPaint();manualOcrSetStatus('文字の範囲を指やマウスで囲んでから「読み取り開始」を押してね。囲まない場合は写真全体を読み取るよ。');};
+ img.onerror=()=>{manualOcrFile=null;panel.style.display='none';manualOcrSetStatus('写真を開けませんでした。JPEG・PNGで試してね。');};img.src=manualOcrPreviewUrl;
+}
+async function manualOcrRun(){
+ const file=manualOcrFile;if(!file||manualOcrBusy)return;
+ const old=document.getElementById('manual-ocr-text');if(old?.value.trim()&&!confirm('今の読み取り結果を新しい結果で置き換えますか？'))return;
  manualOcrBusy=true;
  const buttons=[...document.querySelectorAll('.manual-ocr-actions button')];
  const mode=document.getElementById('manual-ocr-language')?.value==='mixed'?'mixed':'ja';
  const layout=document.getElementById('manual-ocr-layout')?.value||'page';
- manualOcrCandidates=[];
- buttons.forEach(b=>b.disabled=true);
- const img=document.getElementById('manual-ocr-preview');
- if(manualOcrPreviewUrl){URL.revokeObjectURL(manualOcrPreviewUrl);manualOcrPreviewUrl=null;}
- if(img){manualOcrPreviewUrl=URL.createObjectURL(file);img.src=manualOcrPreviewUrl;img.style.display='block';}
+ const quality=document.getElementById('manual-ocr-quality')?.value||'best';
+ const previousCandidates=manualOcrCandidates;manualOcrCandidates=[];buttons.forEach(b=>b.disabled=true);
  const output=document.getElementById('manual-ocr-output');
- if(output)output.style.display='none';
+ // Keep the previous result visible during retry.
  manualOcrSetStatus('写真を準備しています…');
  let worker=null;
  try{
-  const blob=await manualOcrPrepareImage(file);
+  const blob=await manualOcrPrepareImage(file,manualOcrRect);
   manualOcrSetStatus('日本語の文字認識プログラムを読み込み中…（初回は通信が必要です）');
   await manualOcrLoadLibrary();
   // ブラウザー内のWorkerで処理する。写真のアップロードAPIは使用しない。
-  worker=await window.Tesseract.createWorker(mode==='mixed'?'jpn+eng':'jpn',1,{
+  worker=await manualOcrWorker(mode==='mixed'?'jpn+eng':'jpn',quality,{
    logger:m=>{
     if(!manualOcrBusy)return;
     const pct=typeof m.progress==='number'?' '+Math.round(m.progress*100)+'%':'';
@@ -1273,8 +1312,8 @@ async function manualOcrChoose(event){
    }
   });
   manualOcrSetStatus('写真から文字を読み取っています…');
-  const psm=layout==='sparse'?'11':layout==='block'?'6':'3';
-  const alt=layout==='sparse'?'6':layout==='block'?'11':'6';
+  const psm=layout==='line'?'7':layout==='hand'?'6':layout==='sparse'?'11':layout==='block'?'6':'3';
+  const alt=layout==='line'?'13':layout==='hand'?'11':layout==='sparse'?'6':layout==='block'?'11':'6';
   const passes=[{label:'標準補正',image:blob.enhanced,psm},{label:'薄い文字を強調',image:blob.strong,psm:alt},{label:'原画像',image:blob.raw,psm}];
   for(let i=0;i<passes.length;i++){
    const pass=passes[i];
@@ -1282,12 +1321,12 @@ async function manualOcrChoose(event){
    try{
     await worker.setParameters({tessedit_pageseg_mode:pass.psm,user_defined_dpi:'300'});
     const r=await worker.recognize(pass.image);
-    const text=(r?.data?.text||'').trim();
+    const text=manualOcrClean(r?.data?.text);
     if(text)manualOcrCandidates.push({label:pass.label,text,confidence:Number(r?.data?.confidence)||0});
    }catch(e){if(i===passes.length-1&&!manualOcrCandidates.length)throw e;}
   }
   // 自動選択は目安。候補はすべて保持し、原文との照合を優先する。
-  const score=v=>v.confidence+Math.min(10,Math.log2(1+v.text.replace(/\s/g,'').length)*1.3);
+  const score=v=>v.confidence;
   manualOcrCandidates.sort((a,b)=>score(b)-score(a));
   const best=manualOcrCandidates[0]||{text:'',confidence:0};
   const text=best.text;
@@ -1297,8 +1336,9 @@ async function manualOcrChoose(event){
   if(!area)throw new Error('入力画面が閉じられました。もう一度写真を選んでください');
   area.value=text;
   if(output)output.style.display='block';
-  manualOcrSetStatus(text?'読み取り完了！候補を切り替えて比較できます。数字・手書き文字も必ず原文と照合してね。':'文字が見つかりませんでした。用紙に近づいて撮り直すか、手入力してください。');
+  manualOcrSetStatus(text?(best.confidence<65?'認識指標が低めです。範囲を狭くして再読取するか、原文を見て修正してね。':'読み取り完了！候補を比較し、必ず原文と照合してね。'):'文字が見つかりませんでした。用紙に近づいて撮り直すか、手入力してください。');
  }catch(error){
+  manualOcrCandidates=previousCandidates;
   manualOcrSetStatus('読み取れませんでした：'+(error?.message||String(error))+'。通信状態を確認するか、下の手順欄へ直接入力してください。');
  }finally{
   if(worker)try{await worker.terminate()}catch(_){/* 終了失敗時もUIを戻す */}
@@ -1370,9 +1410,10 @@ function manualHtml(){
   ${manualCategoryEditor(editor,tree)}
   <div class="manual-ocr">
     <h4>${uiIcon('camera')} 写真・PDFから文字を読み取る</h4>
-    <p class="manual-ocr-desc">印刷された日本語の書類向け。影・明暗を自動補正し、3種類の読み取り候補を比較できます。手書き文字は誤認識が多くなることがあります。用紙全体に均等に光を当て、文字が大きく写るよう撮影してね。</p>
+    <p class="manual-ocr-desc">写真を選び、文字のある範囲を囲んでから読み取り開始。高精度モデル・影補正・3種類の候補を比較できます。手書きは印刷文字より苦手なので、1行ずつ囲むと試しやすいよ。</p>
     <label>認識する言語<select id="manual-ocr-language"><option value="ja">日本語優先（数字・一般的な記号を含む）</option><option value="mixed">日本語＋英語（英語・型番が多い書類）</option></select></label>
-    <label>書類の種類<select id="manual-ocr-layout"><option value="page">通常の書類</option><option value="sparse">記入欄・箇条書き・文字がまばらな書類</option><option value="block">文章の一部分・近接撮影</option></select></label>
+    <label>書類の種類<select id="manual-ocr-layout"><option value="page">通常の書類</option><option value="sparse">記入欄・箇条書き・文字がまばらな書類</option><option value="block">文章の一部分・近接撮影</option><option value="hand">手書き・数行のメモ（試験）</option><option value="line">1行だけ（手書きにも）</option></select></label>
+    <label>認識精度<select id="manual-ocr-quality"><option value="best">高精度（初回は大きな言語データを取得）</option><option value="standard">標準（軽量）</option></select></label>
     <div class="manual-ocr-actions">
       <button type="button" onclick="document.getElementById('manual-ocr-camera').click()">${uiIcon('camera')} カメラで撮影</button>
       <button type="button" onclick="document.getElementById('manual-ocr-gallery').click()">${uiIcon('image')} 写真を選ぶ</button>
@@ -1383,6 +1424,11 @@ function manualHtml(){
     <div class="manual-pdf-options"><label>PDF読み取り方法<select id="manual-pdf-mode"><option value="auto">自動（文字データ優先、文字なしページはOCR）</option><option value="text">文字データのみ（高速）</option><option value="scan">全ページ画像OCR（スキャン用）</option></select></label><label>PDFページ範囲（空欄＝全ページ）<input id="manual-pdf-range" placeholder="例：1-3 または 2"></label></div>
      <input id="manual-pdf-file" type="file" accept=".pdf,application/pdf" style="display:none" onchange="manualPdfChoose(event)">
      <img id="manual-ocr-preview" class="manual-ocr-preview" alt="読み取り対象の写真">
+    <div id="manual-ocr-crop-panel" style="display:none;margin:12px 0">
+      <p class="manual-ocr-desc">指・マウスで文字の周りをドラッグして囲んでね。青い枠内だけを読み取ります。</p>
+      <canvas id="manual-ocr-crop" style="display:block;max-width:100%;max-height:440px;width:auto;height:auto;margin:0 auto;border-radius:6px;touch-action:none;cursor:crosshair" onpointerdown="manualOcrCropPointer(event,'down')" onpointermove="manualOcrCropPointer(event,'move')" onpointerup="manualOcrCropPointer(event,'up')" onpointercancel="manualOcrCropPointer(event,'cancel')"></canvas>
+      <div class="manual-ocr-actions" style="margin-top:8px"><button type="button" class="primary" onclick="manualOcrRun()">読み取り開始・再読取</button><button type="button" onclick="manualOcrClearCrop()">範囲を解除</button></div>
+    </div>
     <p id="manual-ocr-status" class="manual-ocr-status" role="status" aria-live="polite">日本語の文字認識には、初回にインターネット接続が必要です。</p>
     <div id="manual-ocr-output" class="manual-ocr-output">
       <label for="manual-ocr-candidate">読み取り候補（比較できます）</label><select id="manual-ocr-candidate" onchange="manualOcrSelectCandidate(event)"></select>
@@ -1408,7 +1454,7 @@ function manualHtml(){
  <div id="manual-search-results">${manualSearchResults(entries,allEntries)}</div></section>`;
 }
 
-function manualResetPreview(){if(manualOcrPreviewUrl){URL.revokeObjectURL(manualOcrPreviewUrl);manualOcrPreviewUrl=null;}manualOcrCandidates=[];}
+function manualResetPreview(){manualOcrFile=null;manualOcrRect=null;manualOcrStart=null;if(manualOcrPreviewUrl){URL.revokeObjectURL(manualOcrPreviewUrl);manualOcrPreviewUrl=null;}manualOcrCandidates=[];}
 const manualPdfBase='https://cdn.jsdelivr.net/npm/pdfjs-dist@4.10.38/';
 let manualPdfModule=null;
 async function manualPdfLibrary(){
@@ -1448,7 +1494,7 @@ async function manualPdfChoose(event){
   loading=lib.getDocument({data:new Uint8Array(await file.arrayBuffer()),cMapUrl:manualPdfBase+'cmaps/',cMapPacked:true,standardFontDataUrl:manualPdfBase+'standard_fonts/',isEvalSupported:false,disableFontFace:true,enableXfa:false});
   doc=await loading.promise;const [start,end]=manualPdfRange(range,doc.numPages);
   if(end-start+1>50)throw Error('一度に読み取れるのは50ページまで。ページ範囲を分けてね。');
-  manualResetPreview();const img=document.getElementById('manual-ocr-preview');if(img){img.removeAttribute('src');img.style.display='none';}
+  manualResetPreview();manualOcrFile=null;manualOcrRect=null;document.getElementById('manual-ocr-crop-panel').style.display='none';const img=document.getElementById('manual-ocr-preview');if(img){img.removeAttribute('src');img.style.display='none';}
   for(let n=start;n<=end;n++){
    manualOcrSetStatus(`PDF ${n}/${doc.numPages}ページを読み取り中…`);const page=await doc.getPage(n);let text='',source='文字データ';
    try{
@@ -1456,8 +1502,8 @@ async function manualPdfChoose(event){
     // Treat blank pages and obviously damaged text layers as OCR candidates.
     if(method==='scan'||(method==='auto'&&(!text.replace(/\s/g,'')||(/�/.test(text)&&text.replace(/[^�]/g,'').length>text.length/5)))){
      source='画像OCR';ocrCount++;
-     if(!worker){await manualOcrLoadLibrary();worker=await window.Tesseract.createWorker(lang,1);await worker.setParameters({tessedit_pageseg_mode:layout==='sparse'?'11':layout==='block'?'6':'3',user_defined_dpi:'300'});}
-     const base=page.getViewport({scale:1});const scale=Math.min(3,3000/Math.max(base.width,base.height));const viewport=page.getViewport({scale});const canvas=document.createElement('canvas');canvas.width=Math.ceil(viewport.width);canvas.height=Math.ceil(viewport.height);
+     if(!worker){worker=await manualOcrWorker(lang,document.getElementById('manual-ocr-quality')?.value||'best');await worker.setParameters({tessedit_pageseg_mode:layout==='line'?'7':layout==='sparse'?'11':['block','hand'].includes(layout)?'6':'3',user_defined_dpi:'300'});}
+     const base=page.getViewport({scale:1});const scale=Math.min(4,3600/Math.max(base.width,base.height),Math.sqrt(9000000/(base.width*base.height)));const viewport=page.getViewport({scale});const canvas=document.createElement('canvas');canvas.width=Math.ceil(viewport.width);canvas.height=Math.ceil(viewport.height);
      try{await page.render({canvasContext:canvas.getContext('2d'),viewport,background:'white'}).promise;const r=await worker.recognize(canvas);text=(r?.data?.text||'').trim();}finally{canvas.width=0;canvas.height=0;}
     }
     if(!text)emptyCount++;
